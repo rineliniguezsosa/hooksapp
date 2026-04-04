@@ -6,8 +6,10 @@ const colors = {
     green:'bg-green-500 animate-pulse'
 }
 
+type TrafficLightColor = 'red' | 'yellow' | 'green'
+
 export const TrafficLight = () => {
-    const [light, setlight] = useState('red');
+    const [light, setlight] = useState<TrafficLightColor>('red');
     return (
         <div className="min-h-screen bg-gradient from-slate-900 via-gray-900 to-slate-800 flex items-center justify-center p-4">
         <div className="flex flex-col items-center space-y-8">
