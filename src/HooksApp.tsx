@@ -1,8 +1,8 @@
-import { TrafficLight } from "./components/TrafficLight"
-
+// import { TrafficLight } from "./components/TrafficLight"
+import { TrafficLightWithEffect } from "./components/TrafficLightWithEffect"
 
 export const HooksApp = () => {
   return (
-       <TrafficLight/>
+       <TrafficLightWithEffect/>
   )
 }
